@@ -6,17 +6,17 @@
 
 ## Related Topics
 
-* *[HTML Basics](https://github.com/learning-zone/html-basics)*
-* *[CSS Basics](https://github.com/learning-zone/css-basics)*
-* *[JavaScript Basics](https://github.com/learning-zone/javascript-basics)*
-* *[React Coding Practice](react-coding-practice.md)*
-* *[React Quick Reference](react-quick-reference.md)*
-* *[Redux Quick Reference](redux-quick-reference.md)*
-* *[Jest Quick Reference](jest-quick-reference.md)*
-* *[React Best Practices](best-practices.md)*
-* *[React Unit Testing](https://github.com/learning-zone/react-unit-testing)*
-* *[React Project - ToDo App](https://github.com/learning-zone/react-todo-app)*
-* *[React Project - My Store App](https://github.com/learning-zone/my-store-app)*
+* *[HTML Basics]
+* *[CSS Basics]
+* *[JavaScript Basics]
+* *[React Coding Practice]
+* *[React Quick Reference]
+* *[Redux Quick Reference]
+* *[Jest Quick Reference]
+* *[React Best Practices]
+* *[React Unit Testing]
+* *[React Project - ToDo App]
+* *[React Project - My Store App]
 
 <br/>
 
@@ -77,25 +77,13 @@ The main objective of ReactJS is to develop User Interfaces (UI) that improves t
 
 * *[https://reactjs.org/tutorial/tutorial.html](https://reactjs.org/tutorial/tutorial.html)*
 
-<div align="right">
-    <b><a href="#table-of-contents">↥ back to top</a></b>
-</div>
-
 ## Q. How React works?
 
 React implements a virtual DOM that is basically a DOM tree representation in Javascript. So when it needs to read or write to the DOM, it will use the virtual representation of it. Then the virtual DOM will try to find the most efficient way to update the browsers DOM.
 
 Unlike browser DOM elements, React elements are plain objects and are cheap to create. React DOM takes care of updating the DOM to match the React elements. The reason for this is that JavaScript is very fast and it is worth keeping a DOM tree in it to speedup its manipulation.
 
-<div align="right">
-    <b><a href="#table-of-contents">↥ back to top</a></b>
-</div>
-
 ## Q. List some of the major advantages and limitations of React?
-
-<p align="center">
-  <img src="assets/react-features.png" alt="React-Features" width="500px" />
-</p>
 
 **Advantages:**  
 
@@ -115,10 +103,6 @@ Testable. React native tools are offered for testing, debugging code.
 * View-orientedness is one of the cons of ReactJS. It should be found 'Model' and 'Controller' to resolve 'View' problem.
 * Not using isomorphic approach to exploit application leads to search engines indexing problems.
 
-<div align="right">
-    <b><a href="#table-of-contents">↥ back to top</a></b>
-</div>
-
 ## Q. Why does React emphasize on unidirectional data flow?
 
 It is also known as one-way data flow, which means the data has one, and only one way to be transferred to other parts of the application. In essence, this means child components are not able to update the data that is coming from the parent component. In React, data coming from a parent is called **props**.
@@ -137,10 +121,6 @@ The view is a result of the application state. State can only change when action
 * More efficient, as the library knows what the boundaries are of each part of the system.
 
 In React, a state is always owned by one component. Any changes made by this state can only affect the components below it, i.e its `children`. Changing state on a component will never affect its parent or its siblings, only the children will be affected. This is the main reason that the state is often moved up in the component tree so that it can be shared between the components that need to access it.
-
-<div align="right">
-    <b><a href="#table-of-contents">↥ back to top</a></b>
-</div>
 
 ## Q. How to declare constant in react?
 
@@ -180,10 +160,6 @@ class App extends React.Component {
 
 **&#9885; [Try this example on CodeSandbox](https://codesandbox.io/s/react-constants-knzec?file=/src/App.js)**
 
-<div align="right">
-    <b><a href="#table-of-contents">↥ back to top</a></b>
-</div>
-
 ## Q. What is Destructuring?
 
 Destructuring is a convenient way of accessing multiple properties stored in objects and arrays. It was introduced to JavaScript by ES6 and has provided developers with an increased amount of utility when accessing data properties in Objects or Arrays.
@@ -215,7 +191,7 @@ export default function App() {
 }
 ```
 
-**&#9885; [Try this example on CodeSandbox](https://codesandbox.io/s/destructuring-in-react-6fxnbh?file=/src/App.js)**
+**&#9885; [Try this example on CodeSandbox]**
 
 <div align="right">
     <b><a href="#table-of-contents">↥ back to top</a></b>
@@ -261,21 +237,13 @@ class App extends React.Component {
 * Some CSS mechanisms like Flexbox and CSS Grid have a special parent-child relationship, and adding divs in the middle makes it hard to keep the desired layout while extracting logical components.
 * The DOM inspector is less cluttered.
 
-<div align="right">
-    <b><a href="#table-of-contents">↥ back to top</a></b>
-</div>
-
 ## Q. What is Virtual DOM?
 
 In React, for every **DOM object**, there is a corresponding "virtual DOM object". A virtual DOM object is a representation of a DOM object, like a lightweight copy. A virtual DOM object has the same properties as a real DOM object, but it lacks the real thing\'s power to directly change what\'s on the screen.
 
 Manipulating DOM is slow, but manipulating Virtual DOM is fast as nothing gets drawn on the screen. So each time there is a change in the state of our application, virtual DOM gets updated first instead of the real DOM.
 
-**&#9885; [Virtual DOM Example](https://codesandbox.io/s/react-virtual-dom-2w52y?file=/src/index.js)**
-
-<div align="right">
-    <b><a href="#table-of-contents">↥ back to top</a></b>
-</div>
+**&#9885; [Virtual DOM Example]**
 
 ## Q. What is the difference between ShadowDOM and VirtualDOM?
 
@@ -298,10 +266,6 @@ Shadow DOM is mostly about encapsulation of the implementation. A single custom 
 **Difference:**
 
 The virtual DOM creates an additional DOM. The shadow DOM simply hides implementation details and provides isolated scope for web components.
-
-<div align="right">
-    <b><a href="#table-of-contents">↥ back to top</a></b>
-</div>
 
 ## # 2. REACT SETUP
 
